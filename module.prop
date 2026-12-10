@@ -1,0 +1,6 @@
+id=Remove the Low ram Restrictions
+name=Low Ram Restriction
+version=1.0
+versionCode=1
+author=John Mark
+description=Override low_ram threshold only
